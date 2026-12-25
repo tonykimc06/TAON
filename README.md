@@ -14,6 +14,10 @@
 
 [THEHACK 행사 목록](https://thehack.team/events/list)
 
+## 프로젝트 파일
+
+- [활동 자료](materials/)　[01_초기기획](materials/01_%EC%B4%88%EA%B8%B0%EA%B8%B0%ED%9A%8D) · [02_AI과외조교_노션](materials/02_AI%EA%B3%BC%EC%99%B8%EC%A1%B0%EA%B5%90_%EB%85%B8%EC%85%98) · [03_해커톤_발표자료](materials/03_%ED%95%B4%EC%BB%A4%ED%86%A4_%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C) · [04_후속사업_학습설계](materials/04_%ED%9B%84%EC%86%8D%EC%82%AC%EC%97%85_%ED%95%99%EC%8A%B5%EC%84%A4%EA%B3%84)
+
 ---
 
 [김지후 · 전체 프로젝트](https://github.com/tonykimc06)
